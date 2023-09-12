@@ -1,4 +1,4 @@
-### Code/Design Review (08/09)
+## Code/Design Review (08/09)
 
 <img src= "https://github.com/kosterm14/your-tribe-for-life-profile-card/assets/61830362/7d91e8fc-930e-446c-82b6-a6912a0256df" width= 50%>
 
