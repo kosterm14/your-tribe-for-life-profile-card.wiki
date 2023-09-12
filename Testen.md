@@ -11,3 +11,5 @@ Ik deed vandaag mijn Code/Design Review met Anouk. Hieronder staan de antwoorden
 * Ja
 * Ja
 * Nee, nog niet
+
+Ze deed ook een test voor mij, de issues zijn [hier](https://github.com/kosterm14/your-tribe-for-life-profile-card/issues) te vinden.
