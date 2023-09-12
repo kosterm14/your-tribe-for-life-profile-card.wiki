@@ -1,8 +1,13 @@
 ## Problemen
-*
-* 
-* 
-* 
+* Ik was in het begin vergeten de opdracht te forken. Ik werkte dus in een bestand dat ik niet naar github kon pushen. Dit zorgde ervoor dat ik opnieuw moest beginnen. Ik vond dit toen op zich niet erg aangezien ik net begonnen was.
+* Het bleek dat ik de Prismic slicemachine niet meer kon openen op port:9999 omdat ik die al geopend had met mijn vorige bestand. Ik heb na veel googlen uiteindelijk een [manier gevonden](https://stackoverflow.com/questions/73695265/next-js-how-to-specify-a-port-to-run-start-slicemachine-app-on) om de slicemachine te openen op een andere port. Ik koos hiervoor port:5000.
+```
+npm run slicemachine -- --port 5000
+```
+* Het openen van een andere port moest ik handmatig doen met een command. Dit zorgde ervoor dat Svelte en Prismic niet tegelijk aan het runnen waren. Hierdoor werkte ze niet allebei tegelijk. Om dit te fixen moest ik ervoor zorgen dat ik ze tegelijk kon runnen en dit kon ik alleen als ik erachter zou komen hoe ik port:9999 kon gebruiken. Ik heb heel veel gegoogled en kon helemaal nergens op komen. Ik heb de hulpleraar van [The Ocean Cleanup](https://theoceancleanup.com/) gevraagd en hij heeft me uiteindelijk het advies gegeven mijn laptop opnieuw op te starten. Dit werkte uiteindelijk.
+* Ik kon nu eindelijk Svelte en Prismic tegelijk runnen maar alle wijzigingen die ik maakte werden niet getoont op mijn localhost:5173 zoals het hoorde. De hulpleraar kwam erachter dat mijn mappenstuctuur niet klopte. We testte wat code in een specifieke map en alles wat je hierin bewerkte werkte wel op de localhost. Hij zei me dat ik de overbodige mappen kon verwijderen.
+* Ik heb de mappen verwijderd maar nu werkt helemaal niks meer. Ik heb nu opeens 4 errors in mijn Visual Studio Code. Er staat dat verschillende Prismic/Svelte modules niet gevonden kunnen worden. Ik heb geprobeerd het te redden door via GitHub Desktop mijn changes te discarden maar dit was tevergeefs.
+* Ik heb alles verwijderd en heb de deeltaak opnieuw geforked. Ik heb SvelteKit en Prismic opnieuw gedownload en begin vanaf 0. Ondanks dit heb ik nu nog steeds een ParsingError.
 
 ## Prismic.io
 https://prismic.io/docs/svelte
