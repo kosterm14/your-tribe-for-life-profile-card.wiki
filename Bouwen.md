@@ -9,7 +9,8 @@ npm run slicemachine -- --port 5000
 * Ik heb de mappen verwijderd maar nu werkt helemaal niks meer. Ik heb nu opeens 4 errors in mijn Visual Studio Code. Er staat dat verschillende Prismic/Svelte modules niet gevonden kunnen worden. Ik heb geprobeerd het te redden door via GitHub Desktop mijn changes te discarden maar dit was tevergeefs.
 * Ik heb alles verwijderd en heb de deeltaak opnieuw geforked. Ik heb SvelteKit en Prismic opnieuw gedownload en begin vanaf 0. Ondanks dit heb ik nu nog steeds een ParsingError. Ik heb weer geprobeerd mijn laptop opnieuw op te starten en krijg nu een andere error. "npm ERR! code ENOENT"
 
-## Prismic.io
+## Setup
+### Prismic.io
 https://prismic.io/docs/svelte
 
 <img src= "https://github.com/kosterm14/your-tribe-for-life-profile-card/assets/61830362/1f104465-79b6-4aff-a384-aa38953b9a95" width=20%>
@@ -32,7 +33,7 @@ npm run dev
 
 <img src= "https://github.com/kosterm14/your-tribe-for-life-profile-card/assets/61830362/3b7ee5bf-6dc4-4a1e-b198-b60ace8da832" width=20%>
 
-## SvelteKit
+### SvelteKit
 https://svelte.dev/docs/introduction
 
 ```
