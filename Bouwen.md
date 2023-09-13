@@ -4,10 +4,11 @@
 ```
 npm run slicemachine -- --port 5000
 ```
-* Het openen van een andere port moest ik handmatig doen met een command. Dit zorgde ervoor dat Svelte en Prismic niet tegelijk aan het runnen waren. Hierdoor werkte ze niet allebei tegelijk. Om dit te fixen moest ik ervoor zorgen dat ik ze tegelijk kon runnen en dit kon ik alleen als ik erachter zou komen hoe ik port:9999 kon gebruiken. Ik heb heel veel gegoogled en kon helemaal nergens op komen. Ik heb de hulpleraar van [The Ocean Cleanup](https://theoceancleanup.com/) gevraagd en hij heeft me uiteindelijk het advies gegeven mijn laptop opnieuw op te starten. Dit werkte uiteindelijk.
+* Het openen van een andere port moest ik handmatig doen met een command. Dit zorgde ervoor dat Svelte en Prismic niet tegelijk aan het runnen waren. Hierdoor werkte ze niet allebei tegelijk. Om dit te fixen moest ik ervoor zorgen dat ik ze tegelijk kon runnen en dit kon ik alleen als ik erachter zou komen hoe ik port:9999 kon gebruiken. Ik heb heel veel gegoogled en kon helemaal nergens op komen. Ik heb de hulpleraar Martijn gevraagd en hij heeft me uiteindelijk het advies gegeven mijn laptop opnieuw op te starten. Dit werkte uiteindelijk.
 * Ik kon nu eindelijk Svelte en Prismic tegelijk runnen maar alle wijzigingen die ik maakte werden niet getoont op mijn localhost:5173 zoals het hoorde. De hulpleraar kwam erachter dat mijn mappenstuctuur niet klopte. We testte wat code in een specifieke map en alles wat je hierin bewerkte werkte wel op de localhost. Hij zei me dat ik de overbodige mappen kon verwijderen.
 * Ik heb de mappen verwijderd maar nu werkt helemaal niks meer. Ik heb nu opeens 4 errors in mijn Visual Studio Code. Er staat dat verschillende Prismic/Svelte modules niet gevonden kunnen worden. Ik heb geprobeerd het te redden door via GitHub Desktop mijn changes te discarden maar dit was tevergeefs.
 * Ik heb alles verwijderd en heb de deeltaak opnieuw geforked. Ik heb SvelteKit en Prismic opnieuw gedownload en begin vanaf 0. Ondanks dit heb ik nu nog steeds een ParsingError. Ik heb weer geprobeerd mijn laptop opnieuw op te starten en krijg nu een andere error. "npm ERR! code ENOENT"
+* Ik heb Martijn weer om hulp gevraagd en het probleem was dat ik niet direct in de visitekaart map werkte. Ook was er aangezien ik opnieuw begonnen was geen data meer om naar te verwijzen. Ik heb dit gefixt nu.
 
 ## Setup
 ### Prismic.io
