@@ -53,7 +53,7 @@ Deze slices heb ik daarna data gegeven in Prismic.
 
 <img src= "https://github.com/kosterm14/your-tribe-for-life-profile-card/assets/61830362/62c37f87-a505-492a-887f-2e39db39feed" width= 50%>
 
-```
+``` svelte
 <div class="grid-container">
 	<div class="grid">
 		<div class="div1">
