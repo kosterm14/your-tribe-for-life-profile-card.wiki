@@ -42,8 +42,40 @@ npm run dev
 ```
 
 ## Bouwen
+
+### Slicemachine
+Ik heb eerst slices aangemaakt in de slicemachine.
+
+<img src= "https://github.com/kosterm14/your-tribe-for-life-profile-card/assets/61830362/5702b9dc-7872-434c-a786-dd6276ed1ca3" width= 50%>
+
+### Prismic
+Deze slices heb ik daarna data gegeven in Prismic.
+
+<img src= "https://github.com/kosterm14/your-tribe-for-life-profile-card/assets/61830362/62c37f87-a505-492a-887f-2e39db39feed" width= 50%>
+
+```
+<div class="grid-container">
+	<div class="grid">
+		<div class="div1">
+			<section class="img">
+				<PrismicLink field={slice.primary.github_link}>
+					<PrismicImage field={slice.primary.image} />
+				</PrismicLink>
+			</section>
+		</div>
+		<section class="name">
+			<PrismicRichText field={slice.primary.content} />
+		</section>
+		<section class="github">
+			{slice.primary.github_tag}
+		</section>
+	</div>
+</div>
+```
+Ik roep deze data op in Visual Studio Code.
+
 ### Mobile
-<img src= "https://github.com/kosterm14/your-tribe-for-life-profile-card/assets/61830362/8ee47b64-31c2-4703-8c92-bc28ba2888d9" width= 50%>
+<img src= "https://github.com/kosterm14/your-tribe-for-life-profile-card/assets/61830362/8ee47b64-31c2-4703-8c92-bc28ba2888d9" width= 20%>
 
 ### Desktop
 <img src= "https://github.com/kosterm14/your-tribe-for-life-profile-card/assets/61830362/5aa9d91c-57fb-4709-a8e5-eb1043efa2cf" width= 50%>
