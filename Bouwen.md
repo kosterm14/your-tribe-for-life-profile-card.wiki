@@ -31,8 +31,6 @@ cd <your-project-name>
 npm run dev
 ```
 
-
-
 ### SvelteKit
 https://svelte.dev/docs/introduction
 
@@ -42,3 +40,10 @@ cd myapp
 npm install
 npm run dev
 ```
+
+## Bouwen
+### Mobile
+<img src= "https://github.com/kosterm14/your-tribe-for-life-profile-card/assets/61830362/8ee47b64-31c2-4703-8c92-bc28ba2888d9" width= 50%>
+
+### Desktop
+<img src= "https://github.com/kosterm14/your-tribe-for-life-profile-card/assets/61830362/5aa9d91c-57fb-4709-a8e5-eb1043efa2cf" width= 50%>
