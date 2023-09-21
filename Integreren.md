@@ -8,7 +8,7 @@ Ik begon door dit te runnen in mijn terminal
 npm i -D @sveltejs/adapter-vercel
 ```
 
-Ik zette deze code daarna in mijn svelte.config.js
+Ik zette deze code daarna in mijn `svelte.config.js`
 ```
 import adapter from '@sveltejs/adapter-vercel';
 
@@ -20,6 +20,8 @@ export default {
 	}
 };
 ```
+
+In mijn `+page.server.js` heb ik mijn `export const prerender = true;` gewijzigd naar `export const prerender = 'auto';`
 
 Hierna ging ik naar [Vercel](https://vercel.com/) en koos ik dit project om te deployen.
 
